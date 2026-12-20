@@ -2,8 +2,8 @@
 
 [![Matrix](https://img.shields.io/badge/Matrix-Synapse-0DBD8B?logo=matrix&logoColor=white)](https://matrix.org/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
-[![Debian](https://img.shields.io/badge/Debian-13.8-A81D33?logo=debian&logoColor=white)](https://ubuntu.com/download/server/thank-you?version=26.04.1&architecture=amd64&lts=true)
-[![Ubuntu](https://img.shields.io/badge/Ubuntu-26.04.1-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com/)
+[![Debian](https://img.shields.io/badge/Debian-13.8-A81D33?logo=debian&logoColor=white)](https://www.debian.org/distrib/)
+[![Ubuntu](https://img.shields.io/badge/Ubuntu-26.04.1-E95420?logo=ubuntu&logoColor=white)]([https://ubuntu.com/](https://ubuntu.com/download/server/thank-you?version=26.04.1&architecture=amd64&lts=true))
 [![LiveKit](https://img.shields.io/badge/LiveKit-MatrixRTC-111111)](https://livekit.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
