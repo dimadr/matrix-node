@@ -26,9 +26,9 @@ It is intended for personal, family, and private deployments. Public registratio
 
 ### Operating systems
 
-- ✔ Debian 13.6
-- ✔ Ubuntu 24.04 LTS
-- ✔ Ubuntu 26.04 LTS
+- ✔ Debian 13.8
+- ✔ Ubuntu 24.04.5 LTS
+- ✔ Ubuntu 26.04.1 LTS
 
 ### Verified functionality
 
