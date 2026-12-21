@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Matrix node installer/checker (v1.3.1)
+# Matrix node installer/checker (v1.3.2)
 # Synapse + PostgreSQL + Caddy + Coturn + LiveKit + lk-jwt-service
 #
 # Usage:
@@ -43,13 +43,14 @@ COTURN_SELF_SIGNED="${COTURN_SELF_SIGNED:-false}"
 SWAP_SIZE_MB="${SWAP_SIZE_MB:-2048}"
 ALLOW_FILE_ONLY_BACKUP="${ALLOW_FILE_ONLY_BACKUP:-false}"
 
-# Image versions. 'latest' is a mutable tag: set SYNAPSE_VERSION, LIVEKIT_VERSION
-# and LK_JWT_VERSION explicitly to pin them.
+# Pin SYNAPSE_VERSION and LIVEKIT_VERSION to replace their mutable latest tags.
+# This configuration uses standalone JWT. Starting at 0.11.0 the service requires
+# a registered Matrix application service. Do not switch this image to latest.
 SYNAPSE_VERSION="${SYNAPSE_VERSION:-latest}"
 POSTGRES_VERSION="${POSTGRES_VERSION:-16-alpine}"
 COTURN_VERSION="${COTURN_VERSION:-4.6.3}"
 LIVEKIT_VERSION="${LIVEKIT_VERSION:-latest}"
-LK_JWT_VERSION="${LK_JWT_VERSION:-latest}"
+LK_JWT_VERSION="${LK_JWT_VERSION:-0.10.1}"
 CADDY_VERSION="${CADDY_VERSION:-2}"
 
 # Runtime state
